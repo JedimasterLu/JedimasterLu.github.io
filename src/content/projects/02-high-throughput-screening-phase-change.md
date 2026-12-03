@@ -1,6 +1,7 @@
 ---
 order: 2
 title: "High-throughput screening of phase change materials"
+hidden: true
 # figure:
 #   imageName: "hts_cover.png"
 #   caption: "Fig 3 | Schematics of quarternary combinatorial thin film with various periodic configurations."
